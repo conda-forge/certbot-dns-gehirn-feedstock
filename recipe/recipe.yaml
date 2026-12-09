@@ -1,5 +1,5 @@
 context:
-  version: "5.10.0"
+  version: "5.11.0"
 
 package:
   name: certbot-dns-gehirn
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/certbot-dns-gehirn/certbot_dns_gehirn-${{ version }}.tar.gz
-  sha256: 2ad1e71c37880d0b1b5bcabf246273913630f44bd5a4dbffea09cce4b069e958
+  sha256: 1c1ed797f89f45bfa046382b1fb63c5634d3691b96daa3fdb557f7d0780b44bb
 
 build:
   noarch: python
